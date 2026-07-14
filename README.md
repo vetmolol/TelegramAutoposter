@@ -1,4 +1,4 @@
-# TelegramAutoposter 4.0
+# TelegramAutoposter 4.1
 
 Telegram-бот для автоматической рассылки постов в супергруппы.
 
@@ -9,10 +9,7 @@ Telegram-бот для автоматической рассылки посто�
 - Индивидуальные посты для каждого канала
 - Настройка интервала рассылки
 - Управление через Telegram бота
-
-## 🔗 Ссылки
-
-- [GitHub](https://github.com/vetmolol/TelegramAutoposter)
+- Автоматическое обновление с GitHub
 
 ## 📋 Требования
 
@@ -44,8 +41,6 @@ pip install -r requirements.txt
 ```
 
 ### Шаг 4: Настроить `.env` файл
-
-Создайте файл `.env` на основе `.env.example`:
 
 ```bash
 cp .env.example .env
@@ -84,7 +79,7 @@ API_HASH=ваш_api_hash_здесь
 |------------|----------|
 | TOKEN | Токен бота (получить у @BotFather) |
 | ADMINS | ID администраторов (через запятую) |
-| DIR | Путь к файлам медиа (оставить пустым для текущей директории) |
+| DIR | Путь к файлам медиа |
 | API_ID | ID приложения с my.telegram.org |
 | API_HASH | Hash приложения с my.telegram.org |
 
@@ -103,18 +98,7 @@ API_HASH=ваш_api_hash_здесь
 
 ## 📄 Лицензия
 
-This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
-the Free Software Foundation, either version 3 of the License, or
-(at your option) any later version.
-
-This program is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License
-along with this program. If not, see <https://www.gnu.org/licenses/>.
+GNU GPL v3 - смотрите файл [LICENSE](LICENSE)
 
 **Правила использования:**
 - ✅ Можно копировать и распространять
@@ -122,6 +106,10 @@ along with this program. If not, see <https://www.gnu.org/licenses/>.
 - ❌ Нельзя продавать или использовать в коммерческих целях
 - ✅ Исходный код должен быть открыт
 
+## 🔧 Обновление
+
+Бот имеет встроенную систему обновлений. Команда `/update` или кнопка "Обновление" проверит наличие новых версий.
+
 ---
 
-TelegramAutoposter 4.0 - Automatic posting bot for Telegram channels.
+TelegramAutoposter 4.1 - Automatic posting bot for Telegram channels.
